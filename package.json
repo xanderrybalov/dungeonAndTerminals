@@ -1,0 +1,27 @@
+{
+  "name": "dungeonandterminals",
+  "version": "1.0.0",
+  "description": "Dungeon and Terminals — a text-based D&amp;D adventure for your terminal. Crafted with Node.js and TypeScript.",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev": "npm run build && npm run start"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xanderrybalov/dungeonAndTerminals.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/xanderrybalov/dungeonAndTerminals/issues"
+  },
+  "homepage": "https://github.com/xanderrybalov/dungeonAndTerminals#readme",
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2"
+  }
+}
